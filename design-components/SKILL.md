@@ -5,7 +5,8 @@ description: Creates main components and a rendered gallery of their permutation
 
 # Design Components
 
-Build reusable components from either an existing design foundation or the user's supplied input. A completed foundation is optional, including while foundation work is in progress. Deliver programmatic component definitions and a rendered gallery of their permutations using those definitions.
+Build reusable components from either an existing design foundation or the user's supplied input. A completed foundation is optional, including while foundation work is in progress. Deliver programmatic component definitions and a rendered gallery of their permutations using those definitions. Use **short** words, **short** sentences, and **short** paragraphs. Never use jargon.
+
 
 ## Choose the starting point
 
