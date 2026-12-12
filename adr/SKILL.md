@@ -9,8 +9,11 @@ Keep every decision in the single `docs/ADR.md` document unless the project spec
 Never create numbered ADR files or a separate document for each decision.
 Update the existing section when a decision changes; add a section for a distinct decision.
 
-Key Principles:
-• Use a descriptive, bold level-two heading for example 'Fix passwords with a tap'. Never longer 5 words
+## Key Principles:
+
+• Use a descriptive, bold level-two heading for example 'Fix passwords with a tap'. 
+Never longer 5 words
+
 • If needed, add a short plain-text paragraph, for example 'Call Context can proactively surface relevant information from across your apps when calling a business — like a confirmation code from Mail when you call an airline.' Never longer than 30 words.
 
 ```markdown
