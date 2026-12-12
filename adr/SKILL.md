@@ -9,11 +9,13 @@ Keep every decision in the single `docs/ADR.md` document unless the project spec
 Never create numbered ADR files or a separate document for each decision.
 Update the existing section when a decision changes; add a section for a distinct decision.
 
-Use a descriptive, bold level-two heading followed by a short plain-text paragraph:
+Key Principles:
+• Use a descriptive, bold level-two heading for example 'Fix passwords with a tap'. Never longer 5 words
+• If needed, add a short plain-text paragraph, for example 'Call Context can proactively surface relevant information from across your apps when calling a business — like a confirmation code from Mail when you call an airline.' Never longer than 30 words.
 
 ```markdown
-## **Keep Records Available Offline**
-Previously loaded records remain available without a network connection so users can review them while offline.
+## **Get things done with Suggestions**
+Now your tabs can be automatically grouped into topics, so related pages are easier to find. And Safari Notify Me monitors pages for changes — for example, a price change or restock — and alerts you when it’s time to act.
 ```
 
 Capture the accepted behavior and material rationale; distinguish future work from implemented behavior.
