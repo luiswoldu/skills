@@ -1,3 +1,5 @@
 **Clear scope**
 
 Try not to gather visual references from too many different products. Ideally, start with 1 product (2 max) and get 7–8 different iterations from **marketing, website, and product**.
+
+Applies to **design-foundation** and **design-components**. Try not to build components first.
