@@ -1,9 +1,9 @@
 ---
-name: design-file
+name: figma-to-css
 description: Turn an established Figma design library into a project-ready global.css or design-system.md draft, then obtain human review before adding or replacing the repository file. Use when a design system must be available to a coding agent in a repository.
 ---
 
-# Design file
+# Figma to CSS
 
 Create a repository-facing representation of the established design library. First inspect the project's framework, existing styles, and documentation. Choose `global.css` when the project consumes CSS variables directly; choose `design-system.md` when the main need is guidance for an agent or the project has no CSS integration. Use both only when each has a distinct purpose or the user asks.
 

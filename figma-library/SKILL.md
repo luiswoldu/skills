@@ -1,9 +1,9 @@
 ---
-name: design-library
+name: figma-library
 description: Build or update a lean Figma design library from a selected visual direction, including semantic color variables, text styles, radius variables, and shadow styles. Use when the design direction is ready to become reusable design definitions.
 ---
 
-# Design library
+# Figma library
 
 Translate the selected visual direction into reusable definitions in the project's Figma file or library. Inspect the existing file and library first; preserve useful names and avoid duplicate collections or styles.
 
