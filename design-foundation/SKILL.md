@@ -1,6 +1,6 @@
 ---
 name: design-foundation
-description: Create a professional-grade HTML design foundation from inputs such as seed colors, a typeface, or visual references. Use to explore and present typography, palettes, and semantic color roles before building a reusable design system.
+description: Create a professional-grade HTML design foundation from seed colors, a typeface, or visual references. Use to explore and present typography, palettes, and semantic color roles before building a reusable design system.
 ---
 
 # Design foundation
@@ -21,7 +21,6 @@ Use the bundled screenshot to guide the typography layout. Its two columns separ
 
 ## Design system rules:
 
-- Variables BEFORE components — components bind to variables. No token = no component.
 - Use **short** words, **short** sentences, and **short** paragraphs.
 - Never use jargon. 
 - Treat supplied colors and font as inputs. Clearly distinguish them from any derived colors or proposed substitutions.
