@@ -1,5 +1,5 @@
 
-For **design-foundation** and **design-components**. 
+For **design-foundation** and **design-components**:
 
 **Order**
 Try to invoke foundations first, then components, not the other way around.
