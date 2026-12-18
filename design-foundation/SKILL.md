@@ -1,6 +1,6 @@
 ---
 name: design-foundation
-description: Create a professional-grade HTML design foundation from seed colors, a typeface, and references. Use to explore and present typography, palettes, and semantic color roles before building a reusable design system.
+description: Create a professional-grade HTML design foundation from inputs such as seed colors, a typeface, or visual references. Use to explore and present typography, palettes, and semantic color roles before building a reusable design system.
 ---
 
 # Design foundation
@@ -15,14 +15,9 @@ Bundle any needed font or image files alongside the HTML using relative paths, o
 
 An existing app framework or another browser-rendered format is appropriate when it materially improves the result or fits the user's project. Deliver its editable source, a working preview, and any minimal run instructions. A design-tool document or account is not required.
 
-## References
+## Typography reference
 
-Use the bundled screenshots as **layout references**, not as project specifications:
-
-- [Type specimen reference](attachments/type-specimen-reference.png): large live type samples, arranged by hierarchy, with each style's size and intended use directly beneath it. The two-column layout separates display and supporting text.
-- [Semantic color reference](attachments/semantic-color-reference.png): grouped use cases, swatches and exact hex values, light/dark rows where relevant, and a side-by-side mapping from human-readable roles to reusable semantic names.
-
-The screenshots' product names, exact type sizes, colors, token names, and status marks are examples. Derive those details from the current project's brief and visual exploration.
+Use the bundled screenshot to guide the typography layout. Its two columns separate display and supporting text. Choose the type styles and specimen text for the current project. [Type specimen reference](attachments/type-specimen-reference.png)
 
 ## Design system rules:
 
@@ -30,8 +25,8 @@ The screenshots' product names, exact type sizes, colors, token names, and statu
 - Use **short** words, **short** sentences, and **short** paragraphs.
 - Never use jargon. 
 - Treat supplied colors and font as inputs. Clearly distinguish them from any derived colors or proposed substitutions.
-- Make a typography specimen in the spirit of the first reference. Render every proposed style as live text in the chosen typeface. Show its size, weight, line height, letter spacing, and intended use close to the sample. Make the hierarchy scannable at a glance. Start with only the styles the project needs; add desktop/mobile variants only when their behavior differs. Labels must match the CSS actually rendered, including responsive changes.
-- Make a color and semantics board in the spirit of the second reference. Group colors by use, show swatches and exact values, and map each proposed use to a semantic name. Show light/dark modes only if the project has both; mark unconfirmed mappings as proposals. Include small contextual samples where they help assess foreground/background pairings or recognizable states.
+- Render every proposed type style as live text in the chosen typeface. Show its size, weight, line height, letter spacing, and intended use close to the sample. Make the hierarchy scannable at a glance. Start with only the styles the project needs; add desktop/mobile variants only when their behavior differs. Labels must match the CSS actually rendered, including responsive changes.
+- Design a color board around the project's use cases, such as surfaces, text, actions, and feedback. Group related roles together and give each role a plain-language label, a rendered swatch, its exact color value, and a semantic token name. When the project uses both light and dark modes, place the two values and swatches together for each role. Mark unconfirmed mappings as proposals. Add small examples where they help assess foreground/background pairings or show a state in context.
 - Compose the page with deliberate hierarchy, generous whitespace, and skip supporting texts. Keep the specimens and swatches central.
 - Define proposed colors and type styles in a consistent set of CSS custom properties or equivalent structured data. Keep rendered samples and displayed values synchronized. Keep presentation-only styling distinct from proposed project tokens. Avoid spacing-token systems and reusable component specifications unless requested.
 - Add interactions only when they improve critique, such as switching an existing light/dark theme or editing specimen text. Keep the essential information visible without interaction, and make any controls keyboard-accessible.
