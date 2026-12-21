@@ -14,10 +14,13 @@ Better output starts with tighter constraints, visual references, and real conte
 
 Left alone, every model falls back on the most common patterns it learned: generic card grids, weak hierarchy, safe and forgettable layouts. The next models can do far more. They write ambitious UI, read screenshots, and can open a browser to check their own work. But they still need direction. Here's what works well:
 
+To test:
+Select low reasoning level to begin with (tip for GPT 5.4, unsure if it upholds for GPT 6.3+)
+
 **1. The input**
 
-→ Define your design system first. Type & color is a must for **/foundation**, spacing and layout rules if you have them, ideally your real tokens.
-→ Show, don't describe. A screenshot or mood board teaches rhythm, spacing and scale.
+→ Define your design system and constraints upfront (i.e., typography, color palette is a must for **/foundation**) Spacing and layout rules only if you have them, ideally your real tokens.
+→ Show, don't describe. Provide visual references or a mood board (i.e., attach a screenshot) to provide visual guardrails for the model.
 → Use real content. Placeholder text produces placeholder thinking.
 
 For **/motion**
