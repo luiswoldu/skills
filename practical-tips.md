@@ -14,8 +14,7 @@ Better output starts with tighter constraints, visual references, and real conte
 
 Left alone, every model falls back on the most common patterns it learned: generic card grids, weak hierarchy, safe and forgettable layouts. The next models can do far more. They write ambitious UI, read screenshots, and can open a browser to check their own work. But they still need direction. Here's what works well:
 
-To test:
-Select low reasoning level to begin with (tip for GPT 5.4, unsure if it upholds for GPT 6.3+)
+Always use **Extra High** reasoning effort from the very first skill prompt through every follow-up because lower settings produced poor results in our tests of both **design-foundation** and **design-motion**.
 
 **1. The input**
 
