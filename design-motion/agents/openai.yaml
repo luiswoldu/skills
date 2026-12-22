@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Motion"
+  short_description: "Design motion systems with tokens and live previews"
+  default_prompt: "Use $design-motion to create or extend this product’s motion system and show three interactive previews."
